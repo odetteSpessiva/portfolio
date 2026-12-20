@@ -1,9 +1,9 @@
-import { useState, useEffect, useRef } from 'react'
+import { useState, useEffect } from 'react'
 import Navbar from './components/Navbar.jsx'
 import Hero from './components/Hero.jsx'
+import Projects from './components/Projects.jsx'
 import About from './components/About.jsx'
 import Skills from './components/Skills.jsx'
-import Projects from './components/Projects.jsx'
 import Contact from './components/Contact.jsx'
 import Footer from './components/Footer.jsx'
 import './App.css'
@@ -15,26 +15,33 @@ export default function App() {
     const sections = document.querySelectorAll('section[id]')
     const observer = new IntersectionObserver(
       (entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            setActiveSection(entry.target.id)
-          }
-        })
+        const visible = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort((a, b) => b.intersectionRatio - a.intersectionRatio)
+        if (visible.length > 0) {
+          setActiveSection(visible[0].target.id)
+        }
       },
-      { threshold: 0.4 }
+      {
+        rootMargin: '-25% 0px -45% 0px',
+        threshold: [0.1, 0.35, 0.6],
+      }
     )
-    sections.forEach(s => observer.observe(s))
+    sections.forEach((section) => observer.observe(section))
     return () => observer.disconnect()
   }, [])
 
   return (
     <div className="app">
+      <a className="skip-link" href="#main-content">
+        Skip to content
+      </a>
       <Navbar active={activeSection} />
-      <main>
+      <main id="main-content">
         <Hero />
+        <Projects />
         <About />
         <Skills />
-        <Projects />
         <Contact />
       </main>
       <Footer />

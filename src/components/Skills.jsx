@@ -1,87 +1,68 @@
-import { useRef } from 'react'
-import useReveal from '../hooks/useReveal.js'
 import './Skills.css'
 
 const SKILL_GROUPS = [
   {
-    category: 'Languages & Systems',
-    color: '#E8253A',
+    category: 'Languages',
     items: [
-      { name: 'C++', level: 92 },
-      { name: 'Python', level: 88 },
-      { name: 'JavaScript / TypeScript', level: 80 },
-      { name: 'WebAssembly', level: 65 },
+      { name: 'Python', note: 'CPGen DSL, Django, scrapers' },
+      { name: 'TypeScript', note: 'CPGen Studio UI & web tools' },
+      { name: 'Rust', note: 'Tauri backend & terminal Snake' },
+      { name: 'C#', note: 'sysinfo Windows utility' },
     ],
   },
   {
-    category: 'Web & Backend',
-    color: '#C8102E',
+    category: 'Desktop & UI',
     items: [
-      { name: 'Django / DRF', level: 88 },
-      { name: 'React', level: 80 },
-      { name: 'Nginx + WSGI', level: 75 },
-      { name: 'REST API Design', level: 82 },
+      { name: 'Tauri', note: 'Cross-layer desktop packaging' },
+      { name: 'WinUI 3 / .NET 10', note: 'Native Windows GUI & Mica' },
+      { name: 'React', note: 'Interactive web interfaces' },
+      { name: 'HTML / CSS / SCSS', note: 'Custom templates & styling' },
     ],
   },
   {
-    category: 'DevOps & Infra',
-    color: '#A00020',
+    category: 'Web & backend',
     items: [
-      { name: 'Docker', level: 82 },
-      { name: 'WSL2 / Linux', level: 85 },
-      { name: 'Tailscale / Networking', level: 72 },
-      { name: 'Selenium / Automation', level: 80 },
+      { name: 'Django', note: 'Istar web app & CHTOJ' },
+      { name: 'DMOJ / CHTOJ', note: 'Online judge fork & contests' },
+      { name: 'JavaScript', note: 'Async voting & judge UI' },
+      { name: 'Timetable parsing', note: 'School tkb scheduling engine' },
     ],
   },
   {
-    category: 'AI & ML',
-    color: '#FF4060',
+    category: 'Compilers & automation',
     items: [
-      { name: 'PyTorch', level: 75 },
-      { name: 'CNN / Vision', level: 72 },
-      { name: 'Audio ML', level: 65 },
-      { name: 'LLM Integration', level: 70 },
+      { name: 'Lexer / Pratt parser', note: 'Indentation-aware CPGen compiler' },
+      { name: 'Python AST', note: 'Hygiene-scoped code emission' },
+      { name: 'VS Code grammars', note: 'TextMate syntax highlighting' },
+      { name: 'ddddocr / threading', note: 'ht-score-scraper automation' },
     ],
   },
 ]
 
 export default function Skills() {
-  const ref = useRef()
-  const visible = useReveal(ref)
-
   return (
-    <section id="skills" className="skills section" ref={ref}>
-      <div className={`section__inner ${visible ? 'revealed' : ''}`}>
-        <div className="section__eyebrow">Skills</div>
-        <h2 className="section__heading">
-          Tools of the trade
-        </h2>
-        <div className="skills__grid">
-          {SKILL_GROUPS.map(({ category, color, items }) => (
-            <div className="skill-card" key={category}>
-              <h3 className="skill-card__category" style={{ color }}>
-                {category}
-              </h3>
-              <div className="skill-card__items">
-                {items.map(({ name, level }) => (
-                  <div className="skill-item" key={name}>
-                    <div className="skill-item__header">
-                      <span className="skill-item__name">{name}</span>
-                      <span className="skill-item__pct" style={{ color }}>{level}%</span>
-                    </div>
-                    <div className="skill-item__bar">
-                      <div
-                        className="skill-item__fill"
-                        style={{
-                          width: visible ? `${level}%` : '0%',
-                          background: color,
-                          transitionDelay: '0.2s',
-                        }}
-                      />
-                    </div>
-                  </div>
+    <section id="skills" className="band skills">
+      <div className="container">
+        <div className="skills__header">
+          <h2 className="band-heading">Tools &amp; stack</h2>
+          <p className="band-lead">
+            The languages and frameworks that actually show up in my public
+            repositories, paired with what I built with them.
+          </p>
+        </div>
+
+        <div className="skills__matrix">
+          {SKILL_GROUPS.map(({ category, items }) => (
+            <div className="skill-group" key={category}>
+              <h3 className="skill-group__title">{category}</h3>
+              <ul className="skill-group__list">
+                {items.map(({ name, note }) => (
+                  <li className="skill-group__item" key={name}>
+                    <span className="skill-group__name">{name}</span>
+                    <span className="skill-group__note">{note}</span>
+                  </li>
                 ))}
-              </div>
+              </ul>
             </div>
           ))}
         </div>

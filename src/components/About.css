@@ -1,76 +1,65 @@
-.about__inner {
-  display: flex;
-  flex-direction: column;
-  gap: 3rem;
-}
-
-.about__body {
+.about__grid {
   display: grid;
-  grid-template-columns: 1fr 280px;
-  gap: 4rem;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.1fr);
+  gap: clamp(2.5rem, 6vw, 5rem);
   align-items: start;
 }
 
-.about__text {
+.about__left {
   display: flex;
   flex-direction: column;
-  gap: 1.2rem;
+  gap: 2.25rem;
 }
 
-.about__text p {
-  color: var(--slate-light);
-  line-height: 1.75;
-  font-size: 1.025rem;
+.about__facts {
+  border-top: 1px solid var(--ink-rule);
 }
 
-.about__stats {
+.about__fact {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 112px 1fr;
   gap: 1rem;
+  padding-block: 0.95rem;
+  border-bottom: 1px solid var(--ink-rule);
+  align-items: baseline;
 }
 
-.about__stat {
-  background: var(--bg-2);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 1rem 1.1rem;
+.about__fact dt {
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--paper-muted);
+}
+
+.about__fact dd {
+  font-size: 0.96rem;
+  font-weight: 500;
+  color: var(--paper);
+}
+
+.about__prose {
   display: flex;
   flex-direction: column;
-  gap: 0.15rem;
-  transition: border-color 0.2s;
+  gap: 1.35rem;
+  padding-top: 0.35rem;
 }
 
-.about__stat:hover {
-  border-color: var(--crimson-glow);
+.about__prose p {
+  font-size: 1.03rem;
+  line-height: 1.72;
+  color: var(--paper-soft);
+  max-width: 60ch;
 }
 
-.about__stat-label {
-  font-family: var(--font-display);
-  font-size: 1.2rem;
-  font-weight: 700;
-  color: var(--crimson-bright);
-}
-
-.about__stat-sub {
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  color: var(--slate);
-}
-
-.about__stat-value {
-  font-size: 0.75rem;
-  color: var(--slate);
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  margin-top: 0.25rem;
-}
-
-@media (max-width: 768px) {
-  .about__body {
+@media (max-width: 820px) {
+  .about__grid {
     grid-template-columns: 1fr;
     gap: 2.5rem;
   }
-  .about__stats {
-    grid-template-columns: repeat(2, 1fr);
+}
+
+@media (max-width: 460px) {
+  .about__fact {
+    grid-template-columns: 1fr;
+    gap: 0.2rem;
   }
 }
