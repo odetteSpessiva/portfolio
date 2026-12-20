@@ -37,34 +37,34 @@ function CpgenSchematic() {
         aria-label="CPGen compiler pipeline from lexer.py to parser.py to Python AST and ast.unparse()"
       >
         {/* Horizontal stage connectors (exact box edges) */}
-        <path d="M112 48H142M238 48H268" stroke="var(--ink-rule-strong)" strokeWidth="1.25" />
+        <path d="M112 48H142M238 48H268" stroke="var(--border-strong)" strokeWidth="1.25" />
 
         {/* Vertical parent-to-child connectors (exact box centers: 64, 190, 316) */}
-        <path d="M64 64V100" stroke="var(--ink-rule-strong)" strokeWidth="1.25" />
-        <path d="M190 64V100" stroke="var(--crimson-line)" strokeWidth="1.25" />
-        <path d="M316 64V100" stroke="var(--crimson-line)" strokeWidth="1.25" />
+        <path d="M64 64V100" stroke="var(--border-strong)" strokeWidth="1.25" />
+        <path d="M190 64V100" stroke="var(--accent-border)" strokeWidth="1.25" />
+        <path d="M316 64V100" stroke="var(--accent-border)" strokeWidth="1.25" />
 
         {/* Row 1: main compiler stages (x: 16..112, 142..238, 268..364; w: 96) */}
-        <rect x="16" y="32" width="96" height="32" rx="4" fill="var(--ink-elevated)" stroke="var(--ink-rule-strong)" />
-        <text x="64" y="51.5" textAnchor="middle" fill="var(--paper-soft)" fontSize="10" fontFamily="JetBrains Mono, monospace">lexer.py</text>
+        <rect x="16" y="32" width="96" height="32" rx="4" fill="var(--bg-surface)" stroke="var(--border-strong)" />
+        <text x="64" y="51.5" textAnchor="middle" fill="var(--text-soft)" fontSize="10" fontFamily="JetBrains Mono, monospace">lexer.py</text>
 
-        <rect x="142" y="32" width="96" height="32" rx="4" fill="var(--crimson-tint)" stroke="var(--crimson)" />
-        <text x="190" y="51.5" textAnchor="middle" fill="var(--paper)" fontSize="10" fontWeight="600" fontFamily="JetBrains Mono, monospace">parser.py</text>
+        <rect x="142" y="32" width="96" height="32" rx="4" fill="var(--accent-tint)" stroke="var(--accent)" />
+        <text x="190" y="51.5" textAnchor="middle" fill="var(--text)" fontSize="10" fontWeight="600" fontFamily="JetBrains Mono, monospace">parser.py</text>
 
-        <rect x="268" y="32" width="96" height="32" rx="4" fill="var(--ink-elevated)" stroke="var(--ink-rule-strong)" />
-        <text x="316" y="51.5" textAnchor="middle" fill="var(--paper-soft)" fontSize="10" fontFamily="JetBrains Mono, monospace">Python AST</text>
+        <rect x="268" y="32" width="96" height="32" rx="4" fill="var(--bg-surface)" stroke="var(--border-strong)" />
+        <text x="316" y="51.5" textAnchor="middle" fill="var(--text-soft)" fontSize="10" fontFamily="JetBrains Mono, monospace">Python AST</text>
 
         {/* Row 2: direct output/responsibility aligned squarely beneath each parent */}
-        <rect x="16" y="100" width="96" height="28" rx="4" fill="var(--ink-surface)" stroke="var(--ink-rule-strong)" />
-        <text x="64" y="117.5" textAnchor="middle" fill="var(--paper-muted)" fontSize="8.8" fontFamily="JetBrains Mono, monospace">INDENT/DEDENT</text>
+        <rect x="16" y="100" width="96" height="28" rx="4" fill="var(--bg-surface)" stroke="var(--border-strong)" />
+        <text x="64" y="117.5" textAnchor="middle" fill="var(--text-muted)" fontSize="8.8" fontFamily="JetBrains Mono, monospace">INDENT/DEDENT</text>
 
-        <rect x="142" y="100" width="96" height="28" rx="4" fill="var(--ink-surface)" stroke="var(--ink-rule-strong)" />
-        <text x="190" y="117.5" textAnchor="middle" fill="var(--paper-muted)" fontSize="8.8" fontFamily="JetBrains Mono, monospace">_u_ hygiene</text>
+        <rect x="142" y="100" width="96" height="28" rx="4" fill="var(--bg-surface)" stroke="var(--border-strong)" />
+        <text x="190" y="117.5" textAnchor="middle" fill="var(--text-muted)" fontSize="8.8" fontFamily="JetBrains Mono, monospace">_u_ hygiene</text>
 
-        <rect x="268" y="100" width="96" height="28" rx="4" fill="var(--crimson-tint)" stroke="var(--crimson-line)" />
-        <text x="316" y="117.5" textAnchor="middle" fill="var(--crimson-text)" fontSize="8.8" fontFamily="JetBrains Mono, monospace">unparse → .py</text>
+        <rect x="268" y="100" width="96" height="28" rx="4" fill="var(--accent-tint)" stroke="var(--accent-border)" />
+        <text x="316" y="117.5" textAnchor="middle" fill="var(--accent-text)" fontSize="8.8" fontFamily="JetBrains Mono, monospace">unparse → .py</text>
 
-        <text x="190" y="160" textAnchor="middle" fill="var(--paper-muted)" fontSize="9.3" fontFamily="JetBrains Mono, monospace">
+        <text x="190" y="160" textAnchor="middle" fill="var(--text-muted)" fontSize="9.3" fontFamily="JetBrains Mono, monospace">
           recursive-descent + Pratt expression parsing
         </text>
       </svg>
@@ -92,33 +92,33 @@ function DesktopSchematic() {
         aria-label="CPGen Studio architecture showing visual schema blocks flowing into Tauri Rust runner to output test files"
       >
         {/* Window chrome */}
-        <rect x="20" y="18" width="340" height="148" rx="6" fill="var(--ink-surface)" stroke="var(--ink-rule-strong)" strokeWidth="1.25" />
-        <line x1="20" y1="42" x2="360" y2="42" stroke="var(--ink-rule)" />
-        <circle cx="36" cy="30" r="3" fill="var(--ink-rule-strong)" />
-        <circle cx="48" cy="30" r="3" fill="var(--ink-rule-strong)" />
-        <circle cx="60" cy="30" r="3" fill="var(--crimson)" />
-        <text x="190" y="33.5" textAnchor="middle" fill="var(--paper-muted)" fontSize="9.5" fontFamily="JetBrains Mono, monospace">CPGen Studio 0.3.0-alpha.1</text>
+        <rect x="20" y="18" width="340" height="148" rx="6" fill="var(--bg-surface)" stroke="var(--border-strong)" strokeWidth="1.25" />
+        <line x1="20" y1="42" x2="360" y2="42" stroke="var(--border)" />
+        <circle cx="36" cy="30" r="3" fill="var(--border-strong)" />
+        <circle cx="48" cy="30" r="3" fill="var(--border-strong)" />
+        <circle cx="60" cy="30" r="3" fill="var(--accent)" />
+        <text x="190" y="33.5" textAnchor="middle" fill="var(--text-muted)" fontSize="9.5" fontFamily="JetBrains Mono, monospace">CPGen Studio 0.3.0-alpha.1</text>
 
         {/* Left schema blocks */}
-        <rect x="38" y="60" width="124" height="24" rx="3" fill="var(--ink-elevated)" stroke="var(--ink-rule-strong)" />
-        <text x="100" y="75.5" textAnchor="middle" fill="var(--paper-soft)" fontSize="9.2" fontFamily="JetBrains Mono, monospace">n = int(1..10^5)</text>
+        <rect x="38" y="60" width="124" height="24" rx="3" fill="var(--bg-surface)" stroke="var(--border-strong)" />
+        <text x="100" y="75.5" textAnchor="middle" fill="var(--text-soft)" fontSize="9.2" fontFamily="JetBrains Mono, monospace">n = int(1..10^5)</text>
 
-        <rect x="38" y="92" width="124" height="24" rx="3" fill="var(--crimson-tint)" stroke="var(--crimson)" />
-        <text x="100" y="107.5" textAnchor="middle" fill="var(--paper)" fontSize="9.2" fontFamily="JetBrains Mono, monospace">array(n) of int</text>
+        <rect x="38" y="92" width="124" height="24" rx="3" fill="var(--accent-tint)" stroke="var(--accent)" />
+        <text x="100" y="107.5" textAnchor="middle" fill="var(--text)" fontSize="9.2" fontFamily="JetBrains Mono, monospace">array(n) of int</text>
 
-        <rect x="38" y="124" width="124" height="24" rx="3" fill="var(--ink-elevated)" stroke="var(--ink-rule-strong)" />
-        <text x="100" y="139.5" textAnchor="middle" fill="var(--paper-muted)" fontSize="9.2" fontFamily="JetBrains Mono, monospace">run solution</text>
+        <rect x="38" y="124" width="124" height="24" rx="3" fill="var(--bg-surface)" stroke="var(--border-strong)" />
+        <text x="100" y="139.5" textAnchor="middle" fill="var(--text-muted)" fontSize="9.2" fontFamily="JetBrains Mono, monospace">run solution</text>
 
         {/* Connector */}
-        <path d="M162 104H208" stroke="var(--crimson-text)" strokeWidth="1.25" strokeDasharray="3 3" />
+        <path d="M162 104H208" stroke="var(--accent-text)" strokeWidth="1.25" strokeDasharray="3 3" />
 
         {/* Right runner / output */}
-        <rect x="208" y="60" width="134" height="88" rx="4" fill="var(--ink-void)" stroke="var(--ink-rule-strong)" />
-        <text x="275" y="79" textAnchor="middle" fill="var(--crimson-text)" fontSize="9.2" fontFamily="JetBrains Mono, monospace">Tauri / Rust runner</text>
-        <line x1="222" y1="88" x2="328" y2="88" stroke="var(--ink-rule)" />
-        <text x="224" y="105" fill="var(--paper-muted)" fontSize="9" fontFamily="JetBrains Mono, monospace">01.in  /  01.out</text>
-        <text x="224" y="121" fill="var(--paper-muted)" fontSize="9" fontFamily="JetBrains Mono, monospace">02.in  /  02.out</text>
-        <text x="224" y="137" fill="var(--paper-soft)" fontSize="9" fontFamily="JetBrains Mono, monospace">03.in  /  03.out</text>
+        <rect x="208" y="60" width="134" height="88" rx="4" fill="var(--bg)" stroke="var(--border-strong)" />
+        <text x="275" y="79" textAnchor="middle" fill="var(--accent-text)" fontSize="9.2" fontFamily="JetBrains Mono, monospace">Tauri / Rust runner</text>
+        <line x1="222" y1="88" x2="328" y2="88" stroke="var(--border)" />
+        <text x="224" y="105" fill="var(--text-muted)" fontSize="9" fontFamily="JetBrains Mono, monospace">01.in  /  01.out</text>
+        <text x="224" y="121" fill="var(--text-muted)" fontSize="9" fontFamily="JetBrains Mono, monospace">02.in  /  02.out</text>
+        <text x="224" y="137" fill="var(--text-soft)" fontSize="9" fontFamily="JetBrains Mono, monospace">03.in  /  03.out</text>
       </svg>
       <div className="schematic__code" aria-hidden="true">
         <code>
@@ -143,18 +143,18 @@ function SysinfoSchematic() {
         role="img"
         aria-label="sysinfo Windows GUI layout with side image panel and live system spec modules"
       >
-        <rect x="20" y="18" width="340" height="148" rx="6" fill="var(--ink-surface)" stroke="var(--ink-rule-strong)" strokeWidth="1.25" />
+        <rect x="20" y="18" width="340" height="148" rx="6" fill="var(--bg-surface)" stroke="var(--border-strong)" strokeWidth="1.25" />
 
         {/* Left image/GIF slot */}
-        <rect x="36" y="34" width="112" height="116" rx="5" fill="var(--crimson-tint)" stroke="var(--crimson-line)" />
-        <rect x="52" y="54" width="80" height="58" rx="3" fill="var(--ink-void)" stroke="var(--ink-rule-strong)" />
-        <circle cx="74" cy="76" r="6" fill="var(--crimson)" />
-        <path d="M58 106L82 86L98 98L114 82L126 106H58Z" fill="var(--ink-rule-strong)" />
-        <text x="92" y="132" textAnchor="middle" fill="var(--paper-soft)" fontSize="9" fontFamily="JetBrains Mono, monospace">side GIF / img</text>
+        <rect x="36" y="34" width="112" height="116" rx="5" fill="var(--accent-tint)" stroke="var(--accent-border)" />
+        <rect x="52" y="54" width="80" height="58" rx="3" fill="var(--bg)" stroke="var(--border-strong)" />
+        <circle cx="74" cy="76" r="6" fill="var(--accent)" />
+        <path d="M58 106L82 86L98 98L114 82L126 106H58Z" fill="var(--border-strong)" />
+        <text x="92" y="132" textAnchor="middle" fill="var(--text-soft)" fontSize="9" fontFamily="JetBrains Mono, monospace">side GIF / img</text>
 
         {/* Right module list */}
-        <text x="168" y="47" fill="var(--paper)" fontSize="10.5" fontWeight="600" fontFamily="JetBrains Mono, monospace">my-setup</text>
-        <line x1="168" y1="55" x2="342" y2="55" stroke="var(--ink-rule)" />
+        <text x="168" y="47" fill="var(--text)" fontSize="10.5" fontWeight="600" fontFamily="JetBrains Mono, monospace">my-setup</text>
+        <line x1="168" y1="55" x2="342" y2="55" stroke="var(--border)" />
         {[
           { k: 'OS', v: 'Windows 11' },
           { k: 'CPU', v: 'live load' },
@@ -164,8 +164,8 @@ function SysinfoSchematic() {
           { k: 'IP', v: 'local address' },
         ].map((row, idx) => (
           <g key={row.k}>
-            <text x="168" y={73 + idx * 14.5} fill="var(--crimson-text)" fontSize="9.2" fontFamily="JetBrains Mono, monospace">{row.k}</text>
-            <text x="218" y={73 + idx * 14.5} fill="var(--paper-soft)" fontSize="9.2" fontFamily="JetBrains Mono, monospace">{row.v}</text>
+            <text x="168" y={73 + idx * 14.5} fill="var(--accent-text)" fontSize="9.2" fontFamily="JetBrains Mono, monospace">{row.k}</text>
+            <text x="218" y={73 + idx * 14.5} fill="var(--text-soft)" fontSize="9.2" fontFamily="JetBrains Mono, monospace">{row.v}</text>
           </g>
         ))}
       </svg>

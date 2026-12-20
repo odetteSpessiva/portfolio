@@ -1,15 +1,6 @@
 .page {
   min-height: 100vh;
-  --page-background: #eef4f7;
-  --text: #1d2930;
-  --muted: #667780;
-  --border: #cbd9df;
-  --table-border: #d4e0e5;
-  --table-background: #f9fcfd;
-  --heading-background: #e4eef2;
-  --accent: #3d7ea6;
-  --empty: #98aab2;
-  background: var(--page-background);
+  background: var(--bg);
   color: var(--text);
   transition:
     background-color 160ms ease,
@@ -17,15 +8,14 @@
 }
 
 .page[data-theme="dark"] {
-  --page-background: #1c1f29;
-  --text: #eaebf1;
-  --muted: #adb0bc;
-  --border: #424550;
-  --table-border: #383b46;
-  --table-background: #252934;
-  --heading-background: #313541;
-  --accent: #83b9d8;
-  --empty: #71858f;
+  --bg: #13162b;
+  --bg-surface: #1b1f3b;
+  --bg-elevated: #242a4f;
+  --border: #3d4261;
+  --text: #dbeaf5;
+  --text-muted: #a3a9c4;
+  --text-subtle: #5a5d7b;
+  --accent: #6f9be3;
 }
 
 .topbar {
@@ -59,7 +49,7 @@
     500 0.68rem "DM Mono",
     monospace;
   letter-spacing: 0.12em;
-  color: var(--muted);
+  color: var(--text-muted);
 }
 
 .theme-toggle {
@@ -121,7 +111,7 @@
 
 .table-shell {
   border: 1px solid var(--border);
-  background: var(--table-background);
+  background: var(--bg-surface);
 }
 
 .table-scroll {
@@ -136,7 +126,7 @@ table {
 }
 
 td {
-  border: 1px solid var(--table-border);
+  border: 1px solid var(--border);
   padding: 18px 12px;
   min-width: 110px;
   text-align: center;
@@ -150,7 +140,7 @@ td:first-child {
 }
 
 td.is-heading {
-  background: var(--heading-background);
+  background: var(--bg-elevated);
   color: var(--text);
   font:
     500 0.8rem "DM Mono",
@@ -158,7 +148,7 @@ td.is-heading {
 }
 
 td.is-current-day {
-  background: color-mix(in srgb, var(--accent) 10%, var(--table-background));
+  background: color-mix(in srgb, var(--accent) 10%, var(--bg-surface));
   box-shadow: inset 2px 0 var(--accent), inset -2px 0 var(--accent);
 }
 
@@ -168,7 +158,7 @@ tr:first-child td {
 }
 
 .empty {
-  color: var(--empty);
+  color: var(--text-subtle);
 }
 
 .table-footer {
@@ -176,7 +166,7 @@ tr:first-child td {
   justify-content: space-between;
   gap: 16px;
   padding: 16px 20px;
-  color: var(--muted);
+  color: var(--text-muted);
   font:
     0.72rem "DM Mono",
     monospace;
@@ -200,12 +190,12 @@ tr:first-child td {
 }
 
 .state p {
-  color: var(--muted);
+  color: var(--text-muted);
   margin: 24px 0 8px;
 }
 
 .state small {
-  color: var(--muted);
+  color: var(--text-muted);
 }
 
 .loader {

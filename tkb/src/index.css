@@ -2,16 +2,25 @@
   box-sizing: border-box;
 }
 :root {
+  --bg: #ebf3f9;
+  --bg-surface: #f7fbfe;
+  --bg-elevated: #dbeaf5;
+  --border: #c1d3e3;
+  --text: #1c244f;
+  --text-muted: #5a5d7b;
+  --text-subtle: #8e93ab;
+  --accent: #223184;
+
   font-family: "Manrope", sans-serif;
-  color: #1d2930;
-  background: #eef4f7;
+  color: var(--text);
+  background: var(--bg);
   font-synthesis: none;
   font-size: 16px;
 }
 body {
   margin: 0;
   min-width: 320px;
-  background: #eef4f7;
+  background: var(--bg);
 }
 button,
 a {

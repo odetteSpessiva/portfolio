@@ -35,35 +35,35 @@
 }
 
 .contact__mail-btn {
-  background: var(--crimson);
-  color: var(--paper);
-  border: 1px solid var(--crimson);
+  background: var(--accent);
+  color: var(--text);
+  border: 1px solid var(--accent);
 }
 
 .contact__mail-btn:hover {
-  background: var(--crimson-hover);
-  border-color: var(--crimson-hover);
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
 }
 
 .contact__copy-btn {
   background: transparent;
-  border: 1px solid var(--ink-rule-strong);
-  color: var(--paper-soft);
+  border: 1px solid var(--border-strong);
+  color: var(--text-soft);
 }
 
 .contact__copy-btn:hover {
-  border-color: var(--paper-muted);
-  color: var(--paper);
-  background: var(--ink-surface);
+  border-color: var(--text-muted);
+  color: var(--text);
+  background: var(--bg-surface);
 }
 
 .contact__links {
   list-style: none;
-  border-top: 1px solid var(--ink-rule);
+  border-top: 1px solid var(--border);
 }
 
 .contact__row {
-  border-bottom: 1px solid var(--ink-rule);
+  border-bottom: 1px solid var(--border);
 }
 
 .contact__link {
@@ -72,12 +72,12 @@
   align-items: center;
   gap: 1rem;
   padding-block: 1.25rem;
-  color: var(--paper);
+  color: var(--text);
   transition: color 0.18s ease, padding-inline 0.18s ease;
 }
 
 .contact__link:hover {
-  color: var(--crimson-text);
+  color: var(--accent-text);
   padding-inline: 0.35rem;
 }
 
@@ -91,16 +91,16 @@
 .contact__link-handle {
   font-family: var(--font-mono);
   font-size: 0.82rem;
-  color: var(--paper-muted);
+  color: var(--text-muted);
 }
 
 .contact__link-icon {
-  color: var(--paper-muted);
+  color: var(--text-muted);
   transition: color 0.18s ease, transform 0.18s ease;
 }
 
 .contact__link:hover .contact__link-icon {
-  color: var(--crimson-text);
+  color: var(--accent-text);
   transform: translate(2px, -2px);
 }
 

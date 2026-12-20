@@ -12,10 +12,10 @@
 }
 
 .navbar--scrolled {
-  background: rgba(20, 16, 19, 0.9);
+  background: color-mix(in srgb, var(--bg) 90%, transparent);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  border-bottom-color: var(--ink-rule);
+  border-bottom-color: var(--border);
 }
 
 .navbar__inner {
@@ -29,7 +29,7 @@
   font-size: 0.95rem;
   font-weight: 600;
   letter-spacing: 0.02em;
-  color: var(--paper);
+  color: var(--text);
   display: inline-flex;
   align-items: center;
   gap: 1px;
@@ -37,11 +37,11 @@
 }
 
 .navbar__logo:hover {
-  color: var(--crimson-text);
+  color: var(--accent-text);
 }
 
 .navbar__bracket {
-  color: var(--crimson-text);
+  color: var(--accent-text);
 }
 
 .navbar__links {
@@ -58,16 +58,16 @@
   padding: 0.45rem 0.85rem;
   font-size: 0.9rem;
   font-weight: 500;
-  color: var(--paper-muted);
+  color: var(--text-muted);
   transition: color 0.18s ease;
 }
 
 .navbar__link:hover {
-  color: var(--paper);
+  color: var(--text);
 }
 
 .navbar__link--active {
-  color: var(--paper);
+  color: var(--text);
 }
 
 .navbar__link--active::after {
@@ -77,7 +77,7 @@
   right: 0.85rem;
   bottom: 0.15rem;
   height: 1.5px;
-  background: var(--crimson);
+  background: var(--accent);
 }
 
 .navbar__toggle {
@@ -85,11 +85,11 @@
   align-items: center;
   justify-content: center;
   background: none;
-  border: 1px solid var(--ink-rule-strong);
+  border: 1px solid var(--border-strong);
   border-radius: 5px;
   width: 38px;
   height: 38px;
-  color: var(--paper);
+  color: var(--text);
 }
 
 .navbar__mobile {
@@ -97,8 +97,8 @@
   top: var(--nav-height);
   left: 0;
   right: 0;
-  background: var(--ink-void);
-  border-bottom: 1px solid var(--ink-rule);
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
 }
 
 .navbar__mobile-inner {
@@ -110,12 +110,12 @@
 .navbar__mobile-link {
   background: none;
   border: none;
-  border-bottom: 1px solid var(--ink-rule);
+  border-bottom: 1px solid var(--border);
   padding: 0.9rem 0;
   text-align: left;
   font-size: 1rem;
   font-weight: 500;
-  color: var(--paper-soft);
+  color: var(--text-soft);
 }
 
 .navbar__mobile-link:last-child {
@@ -123,7 +123,7 @@
 }
 
 .navbar__mobile-link--active {
-  color: var(--crimson-text);
+  color: var(--accent-text);
 }
 
 @media (max-width: 680px) {

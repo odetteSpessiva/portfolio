@@ -7,23 +7,21 @@
 }
 
 :root {
-  /* Core palette: soft Chisa-inspired obsidian-plum charcoal, warm ivory, muted garnet rose */
-  --ink-void: #141013;
-  --ink-surface: #1b161a;
-  --ink-elevated: #231c21;
-  --ink-rule: #2e252b;
-  --ink-rule-strong: #42353e;
+  /* Core palette: soft Chisa-inspired charcoal-plum, warm ivory, muted garnet rose */
+  --bg: #141013;
+  --bg-surface: #1b161a;
+  --border: #2e252b;
+  --border-strong: #42353e;
 
-  --paper: #e7dfe2;
-  --paper-soft: #c2b6bb;
-  --paper-muted: #96888e;
+  --text: #e7dfe2;
+  --text-soft: #c2b6bb;
+  --text-muted: #96888e;
 
-  --crimson: #9e3347;
-  --crimson-hover: #b23e54;
-  --crimson-text: #ce7282;
-  --crimson-wash: rgba(158, 51, 71, 0.14);
-  --crimson-line: rgba(190, 96, 114, 0.42);
-  --crimson-tint: #28171c;
+  --accent: #9e3347;
+  --accent-hover: #b23e54;
+  --accent-text: #ce7282;
+  --accent-tint: #28171c;
+  --accent-border: color-mix(in srgb, var(--accent-text) 45%, transparent);
 
   /* Typography */
   --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
@@ -38,12 +36,12 @@
 
 html {
   scroll-behavior: smooth;
-  background: var(--ink-void);
+  background: var(--bg);
 }
 
 body {
-  background: var(--ink-void);
-  color: var(--paper);
+  background: var(--bg);
+  color: var(--text);
   font-family: var(--font-body);
   font-size: 16px;
   line-height: 1.6;
@@ -53,8 +51,8 @@ body {
 }
 
 ::selection {
-  background: var(--crimson);
-  color: var(--paper);
+  background: var(--accent);
+  color: var(--text);
 }
 
 ::-webkit-scrollbar {
@@ -62,16 +60,16 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: var(--ink-void);
+  background: var(--bg);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--ink-rule-strong);
+  background: var(--border-strong);
   border-radius: 3px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--crimson);
+  background: var(--accent);
 }
 
 a {
@@ -86,7 +84,7 @@ button {
 }
 
 :focus-visible {
-  outline: 2px solid var(--crimson-text);
+  outline: 2px solid var(--accent-text);
   outline-offset: 3px;
   border-radius: 3px;
 }
@@ -126,7 +124,7 @@ button {
 
 .band {
   padding-block: clamp(4.5rem, 9vw, 7.5rem);
-  border-top: 1px solid var(--ink-rule);
+  border-top: 1px solid var(--border);
   scroll-margin-top: var(--nav-height);
 }
 
@@ -136,11 +134,11 @@ button {
   font-weight: 600;
   line-height: 1.1;
   letter-spacing: -0.025em;
-  color: var(--paper);
+  color: var(--text);
 }
 
 .band-lead {
-  color: var(--paper-muted);
+  color: var(--text-muted);
   font-size: 1.02rem;
   line-height: 1.65;
   max-width: 56ch;
@@ -151,8 +149,8 @@ button {
   top: -100%;
   left: 1rem;
   z-index: 200;
-  background: var(--crimson);
-  color: var(--paper);
+  background: var(--accent);
+  color: var(--text);
   padding: 0.55rem 0.9rem;
   font-size: 0.875rem;
   font-weight: 500;

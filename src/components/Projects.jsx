@@ -119,45 +119,45 @@ function ProjectGlyph({ id }) {
     case 'cpgen-studio':
       return (
         <svg viewBox="0 0 420 112" className="inspector__diagram" fill="none" aria-hidden="true">
-          <rect x="28" y="20" width="118" height="22" rx="3" fill="var(--ink-void)" stroke="var(--ink-rule-strong)" />
-          <text x="87" y="34.5" textAnchor="middle" fill="var(--paper-soft)" fontSize="9.2" fontFamily="JetBrains Mono, monospace">scalar block</text>
-          <rect x="28" y="47" width="118" height="22" rx="3" fill="var(--crimson-tint)" stroke="var(--crimson)" />
-          <text x="87" y="61.5" textAnchor="middle" fill="var(--paper)" fontSize="9.2" fontFamily="JetBrains Mono, monospace">array block</text>
-          <rect x="28" y="74" width="118" height="22" rx="3" fill="var(--ink-void)" stroke="var(--ink-rule-strong)" />
-          <text x="87" y="88.5" textAnchor="middle" fill="var(--paper-muted)" fontSize="9.2" fontFamily="JetBrains Mono, monospace">solution binary</text>
-          <path d="M146 58H188M274 58H306" stroke="var(--crimson-text)" strokeWidth="1.25" strokeDasharray="3 3" />
-          <rect x="188" y="36" width="86" height="44" rx="4" fill="var(--crimson-tint)" stroke="var(--crimson)" />
-          <text x="231" y="55" textAnchor="middle" fill="var(--paper)" fontSize="10" fontFamily="JetBrains Mono, monospace">Tauri</text>
-          <text x="231" y="69" textAnchor="middle" fill="var(--crimson-text)" fontSize="8.8" fontFamily="JetBrains Mono, monospace">Rust runner</text>
-          <rect x="306" y="24" width="88" height="68" rx="4" fill="var(--ink-void)" stroke="var(--ink-rule-strong)" />
-          <text x="350" y="46" textAnchor="middle" fill="var(--paper-muted)" fontSize="9" fontFamily="JetBrains Mono, monospace">01.in / .out</text>
-          <text x="350" y="62" textAnchor="middle" fill="var(--paper-muted)" fontSize="9" fontFamily="JetBrains Mono, monospace">02.in / .out</text>
-          <text x="350" y="78" textAnchor="middle" fill="var(--paper-soft)" fontSize="9" fontFamily="JetBrains Mono, monospace">03.in / .out</text>
+          <rect x="28" y="20" width="118" height="22" rx="3" fill="var(--bg)" stroke="var(--border-strong)" />
+          <text x="87" y="34.5" textAnchor="middle" fill="var(--text-soft)" fontSize="9.2" fontFamily="JetBrains Mono, monospace">scalar block</text>
+          <rect x="28" y="47" width="118" height="22" rx="3" fill="var(--accent-tint)" stroke="var(--accent)" />
+          <text x="87" y="61.5" textAnchor="middle" fill="var(--text)" fontSize="9.2" fontFamily="JetBrains Mono, monospace">array block</text>
+          <rect x="28" y="74" width="118" height="22" rx="3" fill="var(--bg)" stroke="var(--border-strong)" />
+          <text x="87" y="88.5" textAnchor="middle" fill="var(--text-muted)" fontSize="9.2" fontFamily="JetBrains Mono, monospace">solution binary</text>
+          <path d="M146 58H188M274 58H306" stroke="var(--accent-text)" strokeWidth="1.25" strokeDasharray="3 3" />
+          <rect x="188" y="36" width="86" height="44" rx="4" fill="var(--accent-tint)" stroke="var(--accent)" />
+          <text x="231" y="55" textAnchor="middle" fill="var(--text)" fontSize="10" fontFamily="JetBrains Mono, monospace">Tauri</text>
+          <text x="231" y="69" textAnchor="middle" fill="var(--accent-text)" fontSize="8.8" fontFamily="JetBrains Mono, monospace">Rust runner</text>
+          <rect x="306" y="24" width="88" height="68" rx="4" fill="var(--bg)" stroke="var(--border-strong)" />
+          <text x="350" y="46" textAnchor="middle" fill="var(--text-muted)" fontSize="9" fontFamily="JetBrains Mono, monospace">01.in / .out</text>
+          <text x="350" y="62" textAnchor="middle" fill="var(--text-muted)" fontSize="9" fontFamily="JetBrains Mono, monospace">02.in / .out</text>
+          <text x="350" y="78" textAnchor="middle" fill="var(--text-soft)" fontSize="9" fontFamily="JetBrains Mono, monospace">03.in / .out</text>
         </svg>
       )
     case 'sysinfo':
       return (
         <svg viewBox="0 0 420 112" className="inspector__diagram" fill="none" aria-hidden="true">
-          <rect x="28" y="16" width="364" height="80" rx="5" fill="var(--ink-void)" stroke="var(--ink-rule-strong)" />
-          <rect x="42" y="28" width="84" height="56" rx="4" fill="var(--crimson-tint)" stroke="var(--crimson-line)" />
-          <text x="84" y="60" textAnchor="middle" fill="var(--paper-soft)" fontSize="9.2" fontFamily="JetBrains Mono, monospace">GIF / img</text>
-          <text x="148" y="42" fill="var(--crimson-text)" fontSize="9.5" fontFamily="JetBrains Mono, monospace">OS</text>
-          <text x="196" y="42" fill="var(--paper-soft)" fontSize="9.5" fontFamily="JetBrains Mono, monospace">Windows 11</text>
-          <text x="148" y="59" fill="var(--crimson-text)" fontSize="9.5" fontFamily="JetBrains Mono, monospace">CPU</text>
-          <text x="196" y="59" fill="var(--paper-soft)" fontSize="9.5" fontFamily="JetBrains Mono, monospace">live usage</text>
-          <text x="148" y="76" fill="var(--crimson-text)" fontSize="9.5" fontFamily="JetBrains Mono, monospace">RAM</text>
-          <text x="196" y="76" fill="var(--paper-soft)" fontSize="9.5" fontFamily="JetBrains Mono, monospace">hot-reload jsonc</text>
-          <text x="376" y="76" textAnchor="end" fill="var(--paper-muted)" fontSize="8.8" fontFamily="JetBrains Mono, monospace">Mica / WinUI 3</text>
+          <rect x="28" y="16" width="364" height="80" rx="5" fill="var(--bg)" stroke="var(--border-strong)" />
+          <rect x="42" y="28" width="84" height="56" rx="4" fill="var(--accent-tint)" stroke="var(--accent-border)" />
+          <text x="84" y="60" textAnchor="middle" fill="var(--text-soft)" fontSize="9.2" fontFamily="JetBrains Mono, monospace">GIF / img</text>
+          <text x="148" y="42" fill="var(--accent-text)" fontSize="9.5" fontFamily="JetBrains Mono, monospace">OS</text>
+          <text x="196" y="42" fill="var(--text-soft)" fontSize="9.5" fontFamily="JetBrains Mono, monospace">Windows 11</text>
+          <text x="148" y="59" fill="var(--accent-text)" fontSize="9.5" fontFamily="JetBrains Mono, monospace">CPU</text>
+          <text x="196" y="59" fill="var(--text-soft)" fontSize="9.5" fontFamily="JetBrains Mono, monospace">live usage</text>
+          <text x="148" y="76" fill="var(--accent-text)" fontSize="9.5" fontFamily="JetBrains Mono, monospace">RAM</text>
+          <text x="196" y="76" fill="var(--text-soft)" fontSize="9.5" fontFamily="JetBrains Mono, monospace">hot-reload jsonc</text>
+          <text x="376" y="76" textAnchor="end" fill="var(--text-muted)" fontSize="8.8" fontFamily="JetBrains Mono, monospace">Mica / WinUI 3</text>
         </svg>
       )
     case 'cpgen':
       return (
         <svg viewBox="0 0 420 112" className="inspector__diagram" fill="none" aria-hidden="true">
           {/* Straight box-edge horizontal connectors */}
-          <path d="M74 56H94M326 56H346" stroke="var(--ink-rule-strong)" strokeWidth="1.25" />
+          <path d="M74 56H94M326 56H346" stroke="var(--border-strong)" strokeWidth="1.25" />
           {/* Exact edge-to-edge split around AST (cy=30) / _u_ SCOPE (cy=84) */}
-          <path d="M158 56H168V30H178M168 56V84H178" stroke="var(--crimson-line)" strokeWidth="1.25" />
-          <path d="M242 30H252V56H262M242 84H252V56" stroke="var(--crimson-line)" strokeWidth="1.25" />
+          <path d="M158 56H168V30H178M168 56V84H178" stroke="var(--accent-border)" strokeWidth="1.25" />
+          <path d="M242 30H252V56H262M242 84H252V56" stroke="var(--accent-border)" strokeWidth="1.25" />
           {[
             { x: 10, y: 42, label: 'LEX' },
             { x: 94, y: 42, label: 'PARSE' },
@@ -173,14 +173,14 @@ function ProjectGlyph({ id }) {
                 width="64"
                 height="28"
                 rx="4"
-                fill={n.label === 'AST' ? 'var(--crimson-tint)' : 'var(--ink-void)'}
-                stroke={n.label === 'AST' ? 'var(--crimson)' : 'var(--ink-rule-strong)'}
+                fill={n.label === 'AST' ? 'var(--accent-tint)' : 'var(--bg)'}
+                stroke={n.label === 'AST' ? 'var(--accent)' : 'var(--border-strong)'}
               />
               <text
                 x={n.x + 32}
                 y={n.y + 17.5}
                 textAnchor="middle"
-                fill={n.label === 'AST' ? 'var(--paper)' : 'var(--paper-muted)'}
+                fill={n.label === 'AST' ? 'var(--text)' : 'var(--text-muted)'}
                 fontSize="8.8"
                 fontFamily="JetBrains Mono, monospace"
               >
@@ -193,56 +193,56 @@ function ProjectGlyph({ id }) {
     case 'istar':
       return (
         <svg viewBox="0 0 420 112" className="inspector__diagram" fill="none" aria-hidden="true">
-          <rect x="28" y="22" width="168" height="68" rx="4" fill="var(--ink-void)" stroke="var(--ink-rule-strong)" />
-          <text x="112" y="49" textAnchor="middle" fill="var(--paper)" fontSize="10" fontFamily="JetBrains Mono, monospace">Anonymous feed</text>
-          <text x="112" y="67" textAnchor="middle" fill="var(--paper-muted)" fontSize="9" fontFamily="JetBrains Mono, monospace">votes / bookmarks</text>
-          <path d="M196 56H224" stroke="var(--crimson-text)" strokeWidth="1.25" strokeDasharray="3 3" />
-          <rect x="224" y="22" width="168" height="68" rx="4" fill="var(--crimson-tint)" stroke="var(--crimson)" />
-          <text x="308" y="49" textAnchor="middle" fill="var(--paper)" fontSize="10" fontFamily="JetBrains Mono, monospace">tkb parser</text>
-          <text x="308" y="67" textAnchor="middle" fill="var(--crimson-text)" fontSize="9" fontFamily="JetBrains Mono, monospace">school timetable</text>
+          <rect x="28" y="22" width="168" height="68" rx="4" fill="var(--bg)" stroke="var(--border-strong)" />
+          <text x="112" y="49" textAnchor="middle" fill="var(--text)" fontSize="10" fontFamily="JetBrains Mono, monospace">Anonymous feed</text>
+          <text x="112" y="67" textAnchor="middle" fill="var(--text-muted)" fontSize="9" fontFamily="JetBrains Mono, monospace">votes / bookmarks</text>
+          <path d="M196 56H224" stroke="var(--accent-text)" strokeWidth="1.25" strokeDasharray="3 3" />
+          <rect x="224" y="22" width="168" height="68" rx="4" fill="var(--accent-tint)" stroke="var(--accent)" />
+          <text x="308" y="49" textAnchor="middle" fill="var(--text)" fontSize="10" fontFamily="JetBrains Mono, monospace">tkb parser</text>
+          <text x="308" y="67" textAnchor="middle" fill="var(--accent-text)" fontSize="9" fontFamily="JetBrains Mono, monospace">school timetable</text>
         </svg>
       )
     case 'chtoj':
       return (
         <svg viewBox="0 0 420 112" className="inspector__diagram" fill="none" aria-hidden="true">
-          <rect x="28" y="24" width="104" height="64" rx="4" fill="var(--ink-void)" stroke="var(--ink-rule-strong)" />
-          <text x="80" y="52" textAnchor="middle" fill="var(--paper)" fontSize="10" fontFamily="JetBrains Mono, monospace">DMOJ</text>
-          <text x="80" y="68" textAnchor="middle" fill="var(--paper-muted)" fontSize="8.8" fontFamily="JetBrains Mono, monospace">upstream</text>
-          <path d="M132 56H160M260 56H288" stroke="var(--crimson-text)" strokeWidth="1.25" strokeDasharray="3 3" />
-          <rect x="160" y="24" width="100" height="64" rx="4" fill="var(--crimson-tint)" stroke="var(--crimson)" />
-          <text x="210" y="52" textAnchor="middle" fill="var(--paper)" fontSize="10" fontFamily="JetBrains Mono, monospace">CHTOJ</text>
-          <text x="210" y="68" textAnchor="middle" fill="var(--crimson-text)" fontSize="8.8" fontFamily="JetBrains Mono, monospace">school fork</text>
-          <rect x="288" y="24" width="104" height="64" rx="4" fill="var(--ink-void)" stroke="var(--ink-rule-strong)" />
-          <text x="340" y="52" textAnchor="middle" fill="var(--paper)" fontSize="10" fontFamily="JetBrains Mono, monospace">Contests</text>
-          <text x="340" y="68" textAnchor="middle" fill="var(--paper-muted)" fontSize="8.8" fontFamily="JetBrains Mono, monospace">live judge</text>
+          <rect x="28" y="24" width="104" height="64" rx="4" fill="var(--bg)" stroke="var(--border-strong)" />
+          <text x="80" y="52" textAnchor="middle" fill="var(--text)" fontSize="10" fontFamily="JetBrains Mono, monospace">DMOJ</text>
+          <text x="80" y="68" textAnchor="middle" fill="var(--text-muted)" fontSize="8.8" fontFamily="JetBrains Mono, monospace">upstream</text>
+          <path d="M132 56H160M260 56H288" stroke="var(--accent-text)" strokeWidth="1.25" strokeDasharray="3 3" />
+          <rect x="160" y="24" width="100" height="64" rx="4" fill="var(--accent-tint)" stroke="var(--accent)" />
+          <text x="210" y="52" textAnchor="middle" fill="var(--text)" fontSize="10" fontFamily="JetBrains Mono, monospace">CHTOJ</text>
+          <text x="210" y="68" textAnchor="middle" fill="var(--accent-text)" fontSize="8.8" fontFamily="JetBrains Mono, monospace">school fork</text>
+          <rect x="288" y="24" width="104" height="64" rx="4" fill="var(--bg)" stroke="var(--border-strong)" />
+          <text x="340" y="52" textAnchor="middle" fill="var(--text)" fontSize="10" fontFamily="JetBrains Mono, monospace">Contests</text>
+          <text x="340" y="68" textAnchor="middle" fill="var(--text-muted)" fontSize="8.8" fontFamily="JetBrains Mono, monospace">live judge</text>
         </svg>
       )
     case 'ht-score-scraper':
       return (
         <svg viewBox="0 0 420 112" className="inspector__diagram" fill="none" aria-hidden="true">
-          <path d="M110 56H158M256 56H304" stroke="var(--crimson-line)" strokeWidth="1.25" />
-          <rect x="24" y="34" width="86" height="44" rx="4" fill="var(--ink-void)" stroke="var(--ink-rule-strong)" />
-          <text x="67" y="54" textAnchor="middle" fill="var(--paper-soft)" fontSize="9.2" fontFamily="JetBrains Mono, monospace">5 workers</text>
-          <text x="67" y="68" textAnchor="middle" fill="var(--paper-muted)" fontSize="8.4" fontFamily="JetBrains Mono, monospace">thread pool</text>
-          <rect x="158" y="34" width="98" height="44" rx="4" fill="var(--crimson-tint)" stroke="var(--crimson)" />
-          <text x="207" y="54" textAnchor="middle" fill="var(--paper)" fontSize="9.5" fontFamily="JetBrains Mono, monospace">ddddocr</text>
-          <text x="207" y="68" textAnchor="middle" fill="var(--crimson-text)" fontSize="8.4" fontFamily="JetBrains Mono, monospace">local captcha</text>
-          <rect x="304" y="34" width="92" height="44" rx="4" fill="var(--ink-void)" stroke="var(--ink-rule-strong)" />
-          <text x="350" y="54" textAnchor="middle" fill="var(--paper-soft)" fontSize="9.2" fontFamily="JetBrains Mono, monospace">Excel</text>
-          <text x="350" y="68" textAnchor="middle" fill="var(--paper-muted)" fontSize="8.4" fontFamily="JetBrains Mono, monospace">auto-resume</text>
+          <path d="M110 56H158M256 56H304" stroke="var(--accent-border)" strokeWidth="1.25" />
+          <rect x="24" y="34" width="86" height="44" rx="4" fill="var(--bg)" stroke="var(--border-strong)" />
+          <text x="67" y="54" textAnchor="middle" fill="var(--text-soft)" fontSize="9.2" fontFamily="JetBrains Mono, monospace">5 workers</text>
+          <text x="67" y="68" textAnchor="middle" fill="var(--text-muted)" fontSize="8.4" fontFamily="JetBrains Mono, monospace">thread pool</text>
+          <rect x="158" y="34" width="98" height="44" rx="4" fill="var(--accent-tint)" stroke="var(--accent)" />
+          <text x="207" y="54" textAnchor="middle" fill="var(--text)" fontSize="9.5" fontFamily="JetBrains Mono, monospace">ddddocr</text>
+          <text x="207" y="68" textAnchor="middle" fill="var(--accent-text)" fontSize="8.4" fontFamily="JetBrains Mono, monospace">local captcha</text>
+          <rect x="304" y="34" width="92" height="44" rx="4" fill="var(--bg)" stroke="var(--border-strong)" />
+          <text x="350" y="54" textAnchor="middle" fill="var(--text-soft)" fontSize="9.2" fontFamily="JetBrains Mono, monospace">Excel</text>
+          <text x="350" y="68" textAnchor="middle" fill="var(--text-muted)" fontSize="8.4" fontFamily="JetBrains Mono, monospace">auto-resume</text>
         </svg>
       )
     default:
       return (
         <svg viewBox="0 0 420 112" className="inspector__diagram" fill="none" aria-hidden="true">
-          <rect x="64" y="18" width="292" height="76" rx="4" fill="var(--ink-void)" stroke="var(--ink-rule-strong)" />
-          <rect x="128" y="50" width="16" height="14" rx="2" fill="var(--ink-rule-strong)" />
-          <rect x="148" y="50" width="16" height="14" rx="2" fill="#5e4c58" />
-          <rect x="168" y="50" width="16" height="14" rx="2" fill="#7c6874" />
-          <rect x="188" y="50" width="16" height="14" rx="2" fill="var(--paper-muted)" />
-          <rect x="208" y="50" width="16" height="14" rx="2" fill="var(--paper-soft)" />
-          <circle cx="288" cy="57" r="6" fill="var(--crimson)" />
-          <text x="80" y="36" fill="var(--paper-muted)" fontSize="9" fontFamily="JetBrains Mono, monospace">$ cargo run</text>
+          <rect x="64" y="18" width="292" height="76" rx="4" fill="var(--bg)" stroke="var(--border-strong)" />
+          <rect x="128" y="50" width="16" height="14" rx="2" fill="var(--border-strong)" />
+          <rect x="148" y="50" width="16" height="14" rx="2" fill="color-mix(in srgb, var(--border-strong) 55%, var(--text-muted))" />
+          <rect x="168" y="50" width="16" height="14" rx="2" fill="color-mix(in srgb, var(--border-strong) 25%, var(--text-muted))" />
+          <rect x="188" y="50" width="16" height="14" rx="2" fill="var(--text-muted)" />
+          <rect x="208" y="50" width="16" height="14" rx="2" fill="var(--text-soft)" />
+          <circle cx="288" cy="57" r="6" fill="var(--accent)" />
+          <text x="80" y="36" fill="var(--text-muted)" fontSize="9" fontFamily="JetBrains Mono, monospace">$ cargo run</text>
         </svg>
       )
   }

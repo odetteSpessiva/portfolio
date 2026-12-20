@@ -19,8 +19,8 @@
   background: linear-gradient(
     to bottom,
     transparent,
-    rgba(190, 96, 114, 0.24) 28%,
-    rgba(190, 96, 114, 0.1) 72%,
+    color-mix(in srgb, var(--accent-text) 26%, transparent) 28%,
+    color-mix(in srgb, var(--accent-text) 10%, transparent) 72%,
     transparent
   );
   pointer-events: none;
@@ -42,7 +42,7 @@
 .hero__origin {
   font-size: 0.92rem;
   font-weight: 500;
-  color: var(--crimson-text);
+  color: var(--accent-text);
   margin-bottom: 0.9rem;
 }
 
@@ -52,14 +52,14 @@
   font-weight: 700;
   line-height: 0.98;
   letter-spacing: -0.035em;
-  color: var(--paper);
+  color: var(--text);
   margin-bottom: 1.5rem;
 }
 
 .hero__lead {
   font-size: clamp(1.02rem, 1.5vw, 1.15rem);
   line-height: 1.65;
-  color: var(--paper-soft);
+  color: var(--text-soft);
   max-width: 44ch;
   margin-bottom: 2.25rem;
 }
@@ -84,30 +84,30 @@
 }
 
 .hero__btn--primary {
-  background: var(--crimson);
-  color: var(--paper);
+  background: var(--accent);
+  color: var(--text);
 }
 
 .hero__btn--primary:hover {
-  background: var(--crimson-hover);
+  background: var(--accent-hover);
 }
 
 .hero__btn--secondary {
   background: transparent;
-  border-color: var(--ink-rule-strong);
-  color: var(--paper-soft);
+  border-color: var(--border-strong);
+  color: var(--text-soft);
 }
 
 .hero__btn--secondary:hover {
-  border-color: var(--paper-muted);
-  color: var(--paper);
-  background: var(--ink-surface);
+  border-color: var(--text-muted);
+  color: var(--text);
+  background: var(--bg-surface);
 }
 
 /* ── Interactive schematic workbench ───────────────────── */
 .workbench {
-  background: var(--ink-surface);
-  border: 1px solid var(--ink-rule-strong);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
   border-radius: 8px;
   overflow: hidden;
 }
@@ -115,19 +115,19 @@
 .workbench__tabs {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  border-bottom: 1px solid var(--ink-rule);
-  background: var(--ink-void);
+  border-bottom: 1px solid var(--border);
+  background: var(--bg);
 }
 
 .workbench__tab {
   position: relative;
   background: none;
   border: none;
-  border-right: 1px solid var(--ink-rule);
+  border-right: 1px solid var(--border);
   padding: 0.85rem 0.75rem;
   font-size: 0.86rem;
   font-weight: 500;
-  color: var(--paper-muted);
+  color: var(--text-muted);
   transition: color 0.18s ease, background-color 0.18s ease;
 }
 
@@ -136,13 +136,13 @@
 }
 
 .workbench__tab:hover {
-  color: var(--paper);
-  background: var(--ink-surface);
+  color: var(--text);
+  background: var(--bg-surface);
 }
 
 .workbench__tab--active {
-  color: var(--paper);
-  background: var(--ink-surface);
+  color: var(--text);
+  background: var(--bg-surface);
 }
 
 .workbench__tab--active::after {
@@ -152,7 +152,7 @@
   right: 0;
   bottom: -1px;
   height: 2px;
-  background: var(--crimson);
+  background: var(--accent);
 }
 
 .workbench__panel {
@@ -174,12 +174,12 @@
   font-family: var(--font-mono);
   font-size: 0.8rem;
   font-weight: 500;
-  color: var(--paper);
+  color: var(--text);
 }
 
 .workbench__meta {
   font-size: 0.78rem;
-  color: var(--paper-muted);
+  color: var(--text-muted);
 }
 
 .schematic__body {
@@ -192,40 +192,40 @@
   width: 100%;
   height: auto;
   display: block;
-  background: var(--ink-void);
-  border: 1px solid var(--ink-rule);
+  background: var(--bg);
+  border: 1px solid var(--border);
   border-radius: 5px;
   padding: 0.5rem;
 }
 
 .schematic__code {
-  background: var(--ink-void);
-  border-left: 2px solid var(--crimson);
+  background: var(--bg);
+  border-left: 2px solid var(--accent);
   padding: 0.7rem 0.9rem;
   font-family: var(--font-mono);
   font-size: 0.76rem;
   line-height: 1.65;
-  color: var(--paper-soft);
+  color: var(--text-soft);
   white-space: pre-wrap;
   overflow-x: auto;
 }
 
 .tok-k {
-  color: var(--crimson-text);
+  color: var(--accent-text);
 }
 
 .tok-n {
-  color: var(--paper);
+  color: var(--text);
 }
 
 .tok-c {
-  color: var(--paper-muted);
+  color: var(--text-muted);
 }
 
 .workbench__caption {
   font-size: 0.88rem;
   line-height: 1.55;
-  color: var(--paper-muted);
+  color: var(--text-muted);
   min-height: 2.75em;
 }
 

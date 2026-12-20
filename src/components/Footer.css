@@ -1,5 +1,5 @@
 .footer {
-  border-top: 1px solid var(--ink-rule);
+  border-top: 1px solid var(--border);
   padding-block: 1.75rem;
 }
 
@@ -15,19 +15,19 @@
   font-family: var(--font-mono);
   font-size: 0.85rem;
   font-weight: 500;
-  color: var(--paper-soft);
+  color: var(--text-soft);
   transition: color 0.18s ease;
 }
 
 .footer__logo:hover {
-  color: var(--crimson-text);
+  color: var(--accent-text);
 }
 
 .footer__bracket {
-  color: var(--crimson-text);
+  color: var(--accent-text);
 }
 
 .footer__copy {
   font-size: 0.84rem;
-  color: var(--paper-muted);
+  color: var(--text-muted);
 }
